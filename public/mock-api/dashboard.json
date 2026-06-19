@@ -1,0 +1,50 @@
+{
+  "kpis": {
+    "revenue": 1512400,
+    "customers": 1240,
+    "orders": 946,
+    "growth": 18.3,
+    "conversion": 6.4
+  },
+  "revenueTrend": [
+    {"month": "Jan", "revenue": 104000},
+    {"month": "Feb", "revenue": 113500},
+    {"month": "Mar", "revenue": 125200},
+    {"month": "Apr", "revenue": 131800},
+    {"month": "May", "revenue": 143600},
+    {"month": "Jun", "revenue": 151240}
+  ],
+  "salesComparison": [
+    {"name": "Q1", "target": 340000, "actual": 312000},
+    {"name": "Q2", "target": 400000, "actual": 378000},
+    {"name": "Q3", "target": 460000, "actual": 432000},
+    {"name": "Q4", "target": 520000, "actual": 494000}
+  ],
+  "customerGrowth": [
+    {"month": "Jan", "customers": 820},
+    {"month": "Feb", "customers": 860},
+    {"month": "Mar", "customers": 910},
+    {"month": "Apr", "customers": 970},
+    {"month": "May", "customers": 1060},
+    {"month": "Jun", "customers": 1240}
+  ],
+  "categoryDistribution": [
+    {"category": "Software", "value": 38},
+    {"category": "Services", "value": 26},
+    {"category": "Hardware", "value": 18},
+    {"category": "Subscriptions", "value": 12},
+    {"category": "Support", "value": 6}
+  ],
+  "customers": [
+    {"name": "Acme Ventures", "revenue": 82000, "orders": 38, "status": "Active", "region": "North America"},
+    {"name": "Nexa Systems", "revenue": 72300, "orders": 28, "status": "Active", "region": "Europe"},
+    {"name": "BlueWave Labs", "revenue": 64000, "orders": 22, "status": "Pending", "region": "APAC"},
+    {"name": "Solarix Group", "revenue": 58300, "orders": 19, "status": "Active", "region": "South America"},
+    {"name": "GreenCore Partners", "revenue": 49500, "orders": 16, "status": "Churned", "region": "Europe"},
+    {"name": "Orion Dynamics", "revenue": 43800, "orders": 14, "status": "Active", "region": "North America"},
+    {"name": "Pioneer Analytics", "revenue": 39100, "orders": 12, "status": "Pending", "region": "APAC"},
+    {"name": "Vertex Holdings", "revenue": 35800, "orders": 10, "status": "Active", "region": "Europe"},
+    {"name": "Luna Retail", "revenue": 28900, "orders": 8, "status": "Churned", "region": "South America"},
+    {"name": "Zenith Works", "revenue": 24500, "orders": 7, "status": "Active", "region": "North America"}
+  ]
+}
